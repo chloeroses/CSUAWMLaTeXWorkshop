@@ -1,0 +1,93 @@
+
+
+\usepackage{amsmath,amssymb,amsthm} % the standard LaTeX math packages
+\usepackage{graphicx} % a basic LaTeX graphics package
+\usepackage{fullpage} % smaller margins
+\usepackage{hyperref} % add clickable links to references
+\usepackage{placeins}
+\usepackage{color} % allows use of color names
+\usepackage[normalem]{ulem}
+\usepackage{realhats}
+\usepackage{float}
+\usepackage{multicol} % allows splitting items up into columns
+
+% Defines the theorem, corollary, etc. fields and mandates how they will be numbered.
+\theoremstyle{plain}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{prop}[thm]{Proposition}
+
+\theoremstyle{definition}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{qst}[thm]{Question}
+\newtheorem{conj}[thm]{Conjecture}
+\newtheorem{ex}[thm]{Example}
+
+% Some of my go-to commands.  Feel free to comment out / make your own.
+
+% Common math fonts
+\newcommand{\bA}{\mathbb{A}} % first set of brackets is how I call it, second set is what it does
+\newcommand{\bC}{\mathbb{C}}
+\newcommand{\bF}{\mathbb{F}}
+\newcommand{\bH}{\mathbb{H}}
+\newcommand{\bK}{\mathbb{K}}
+\newcommand{\bN}{\mathbb{N}}
+\newcommand{\bQ}{\mathbb{Q}}
+\newcommand{\bR}{\mathbb{R}}
+\newcommand{\bT}{\mathbb{T}}
+\newcommand{\bZ}{\mathbb{Z}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\sF}{\mathscr{F}}
+\newcommand{\fp}{\mathfrak{p}}
+\newcommand{\fq}{\mathfrak{q}}
+\newcommand{\fm}{\mathfrak{m}}
+\newcommand{\fn}{\mathfrak{n}}
+\newcommand{\fR}{\mathfrak{R}}
+
+\newcommand{\uu}{\overrightarrow{u}}
+\newcommand{\vv}{\overrightarrow{v}}
+\newcommand{\ww}{\overrightarrow{w}}
+\newcommand{\oo}{\overrightarrow{0}}
+
+\newcommand{\ip}[2]{\left\langle#1,#2\right\rangle} % here the 1 and 2 are the arguments
+\newcommand{\norm}[1]{\left\Vert#1\right\Vert}
+\newcommand{\abs}[1]{\left\vert#1\right\vert}
+\newcommand{\absip}[2]{\left\vert\left\langle#1,#2\right\rangle\right\vert}
+\newcommand{\floor}[1]{\left\lfloor#1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil#1\right\rceil}
+\newcommand{\partials}[2]{\frac{\partial#1}{\partial#2}}
+\newcommand{\langlerangle}[1]{\left\langle#1\right\rangle}
+
+\newcommand{\display}[1]{\begin{displaystyle}#1\end{displaystyle}} 
+\newcommand\tab[1][1cm]{\hspace*{#1}}
+
+\newcommand{\lspan}{\operatorname{span}} % \span is already reserved in LaTeX
+\newcommand{\tr}{\operatorname{tr}} 
+\newcommand{\spark}{\operatorname{spark}}
+\newcommand{\girth}{\operatorname{girth}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Proj}{\operatorname{Proj}}
+\newcommand{\grad}{\operatorname{grad}}
+

@@ -1,0 +1,138 @@
+% The percent signs comment out anything after them
+\documentclass[12pt]{article}
+\input{preamble} % The input alows us to place another tex file into the main one, which can help with organization
+% You can also now import the preamble file into other documents, feel free to steal mine
+
+\title{AWM Workshop 2023}
+\author{Harley Meade}
+\date{October 3, 2023}
+
+% I use this command to add notes while I am still working on things.  If I want to compile without the notes, I comment out the following line and uncomment the line after that one.
+\newcommand{\hcm}[1]{{\color{red}\emph{#1}}}  
+%\newcommand{\hcm}[1]{}
+
+\begin{document}
+
+\maketitle
+\begin{abstract}
+    This is an abstract :)
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+\section{Introduction}
+\subsection{Preamble stuff}
+Typically import from other document, before ``begin document"
+
+\section{Lists}
+\subsection{Unnumbered List}
+
+\begin{itemize}
+    \item pancakes
+    \begin{itemize}
+        \item waffles
+        \begin{itemize}
+            \item french toast
+        \end{itemize}
+        \item cereal
+    \end{itemize}
+\end{itemize}
+
+\subsection{Numbered List}
+
+\begin{enumerate}
+    \item pancake
+    \begin{enumerate}
+        \item waffles
+        \begin{enumerate}
+            \item french toast
+        \end{enumerate}
+    \end{enumerate}
+\end{enumerate}
+
+\section{Formatting}
+Extra spaces      between words don't matter, if you want to do an extra space, you can \ \ \ \ backslash space.
+If you hit enter once, doesn't go to next line.\\
+Double backslash goes to next line, but left aligned.
+
+Hitting enter twice formats it as new paragraph.
+
+\begin{center}
+    this is centering
+\end{center}
+
+\begin{figure}[h!] % the h is supposed to mean 'here' but sometimes it struggles
+    \centering
+    \includegraphics[width=0.5\linewidth]{meme.jpg}
+    \caption{This is a caption}
+    \label{fig:meme}
+\end{figure}
+
+Reference Figure \ref{fig:meme}, Figure~\ref{fig:meme}
+Footnotes\footnote{Whatever you want your footnote to be}
+
+\section{Math}
+\subsection{Math mode}
+Inline $\sum_{i=0}^ni$, fake display mode $\display{\sum_{i=0}^ni}$. Real display mode: $$\sum_{i=0}^ni$$
+
+\subsubsection{Tangent- hyperlinks}
+Very useful link- \url{http://detexify.kirelabs.org/classify.html}
+
+\href{http://detexify.kirelabs.org/classify.html}{Link Label}
+
+% There isn't a better place for this, I highly recommend link sharing instead of sharing directly, as it overrides the collaborator limit
+
+\subsection{Math Formatting}
+Tables- 
+
+% if you do \begin{table}, you have to deal with the annoying placement issues as with images
+
+    \begin{center}
+    \begin{tabular}{c|cc}
+        Person & Place & Thing \\
+        \hline
+        Harley & Library & Candlestick \\
+        Mia & LSC & Sandwich\\
+        Emily & Eddy & Rope \\
+    \end{tabular}
+    \end{center}
+
+    Matrices (different styles: pmatrix, bmatrix)
+
+    $\begin{bmatrix}
+        1 & 2 & 3\\
+        4 & 5 & 6
+    \end{bmatrix}\ \ \ \ \begin{pmatrix}
+        1 & 2 & 3\\
+        4 & 5 & 6
+    \end{pmatrix}$
+
+    Equations- multiple ways to do
+    $$2x-y=3$$
+    $$x+3y=-2$$ % these center the equations individually
+
+    \begin{align}
+        2x-y
+        &=3\\
+        x+3y
+        &=-2 %the &= says we are aligning at the = sign
+    \end{align} 
+
+    \begin{align*} % the star says not to number the equations
+        2x-y
+        &=3\\
+        x+3y
+        &=-2
+    \end{align*}
+
+    My commands make my life easier
+
+    $$\langle\frac{2}{3},\frac{1}{2}\rangle$$ % the langle/rangle are the brackets, notice it looks bad
+    $$\left\langle\frac{2}{3},\frac{1}{2}\right\rangle$$ % left and right make it less ugly
+    $$\ip{\frac23}{\frac1{12}}$$ %the ip is my command, the lack of curly brackets was showing when it isn't necessary (specifically when we just have single digit numbers)
+
+    \hcm{This is a comment I will delete later} % the instructions where this command was defined show you how to toggle it
+
+
+\end{document}
