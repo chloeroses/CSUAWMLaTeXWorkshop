@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1770005724.45823 "c:/Users/1rosi/Documents/CSUAWMLaTeXWorkshop/Harley Meade 2023 AWM/main.tex" "main.pdf" "main" 1770005724.92823 0
+["pdflatex"] 1770009334.17629 "c:/Users/1rosi/Documents/CSUAWMLaTeXWorkshop/Harley Meade 2023 AWM/main.tex" "main.pdf" "main" 1770009334.74819 0
   "C:/Users/1rosi/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1769987987 83358 a8328cf182cf32ae8c92cd2e930e6977 ""
   "C:/Users/1rosi/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcrm1200.pk" 1769988449 14064 7b902edf1a980c4e764d341bbb04a49e ""
   "C:/Users/1rosi/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1758145722 13257343 c2724c994eeac1f288dd2b7e00121789 ""
@@ -104,10 +104,10 @@
   "C:/Users/1rosi/AppData/Local/Programs/MiKTeX/tex/latex/ulem/ulem.sty" 1578651445 15682 94f55b803e160cf7fb6e4d77d07cfe1d ""
   "C:/Users/1rosi/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "c:/Users/1rosi/Documents/CSUAWMLaTeXWorkshop/Harley Meade 2023 AWM/main.tex" 1769988522 3948 8cfdf57bafe44635e2c55403dd4076d1 ""
-  "main.aux" 1770005724 1505 249e10bd229c7c7f0d8c85d33a3382b8 "pdflatex"
-  "main.out" 1770005724 1123 8f4be9614413f49f09a671a9bfbc8a22 "pdflatex"
+  "main.aux" 1770009334 1505 249e10bd229c7c7f0d8c85d33a3382b8 "pdflatex"
+  "main.out" 1770009334 1123 8f4be9614413f49f09a671a9bfbc8a22 "pdflatex"
   "main.tex" 1769988522 3948 8cfdf57bafe44635e2c55403dd4076d1 ""
-  "main.toc" 1770005724 746 f3c120fcd54bd35f7bb5f787f1797007 "pdflatex"
+  "main.toc" 1770009334 746 f3c120fcd54bd35f7bb5f787f1797007 "pdflatex"
   "meme.jpg" 1769987926 121636 24aceaf0271e68a2bcb2f6f26e037bb3 ""
   "preamble.tex" 1769988447 3194 f9fe1f2545f6258841ca7bf372f34017 ""
   (generated)
